@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- TV icon: TV shape -->
+    <path
+        android:fillColor="#E60012"
+        android:pathData="M24,30 L84,30 C87,30 90,33 90,36 L90,66 C90,69 87,72 84,72 L24,72 C21,72 18,69 18,66 L18,36 C18,33 21,30 24,30 Z" />
+    <!-- Screen -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,38 L80,38 L80,66 L28,66 Z" />
+    <!-- Antenna -->
+    <path
+        android:fillColor="#E60012"
+        android:pathData="M54,72 L54,78 M48,78 L60,78" 
+        android:strokeWidth="2"
+        android:strokeColor="#E60012" />
+    <!-- Text "TVB" -->
+    <path
+        android:fillColor="#E60012"
+        android:pathData="M38,55 L38,48 L50,48 M44,55 L44,48 M56,55 L56,48 L68,48 M62,55 L62,48 M62,51.5 L68,51.5" 
+        android:strokeWidth="1.5"
+        android:strokeColor="#E60012" />
+</vector>
